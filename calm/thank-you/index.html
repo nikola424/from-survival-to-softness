@@ -15,6 +15,7 @@
 :root{--blush:#fbeeec;--blush2:#f5dfdc;--rose:#d4917f;--red:#7c2d3b;--red2:#632230;--rust:#c0583a;--ink:#2a1518;--text:#3b2a2d;--mute:#8d7b7f}
 *{box-sizing:border-box}
 html,body{margin:0}
+html{scroll-behavior:smooth}
 body{color:var(--text);font:500 17px/1.55 Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:#fff}
 img{display:block;max-width:100%}
 .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
@@ -48,6 +49,12 @@ h1 .hl{color:var(--rust)}
 .cal .calendly-inline-widget{min-width:300px;height:720px}
 .note{text-align:center;font-size:14px;color:var(--mute);margin:16px 0 0}
 
+.first{background:var(--blush);padding:64px 0;text-align:center}
+.first h2{font:700 clamp(26px,3.2vw,38px)/1.25 Poppins,sans-serif;letter-spacing:-.015em;color:var(--ink);max-width:820px;margin:0 auto}
+.first p{max-width:680px;margin:18px auto 0;font:500 18px/1.55 Poppins,sans-serif}
+.btn{display:inline-block;margin-top:28px;background:var(--red);color:#fff;text-decoration:none;font:600 17px/1.2 Poppins,sans-serif;padding:17px 44px;border-radius:10px;box-shadow:0 12px 24px -12px rgba(99,34,48,.7)}
+.btn:hover{background:var(--red2)}
+
 footer{background:var(--red2);color:rgba(255,255,255,.75);text-align:center;font-size:12px;line-height:1.6;padding:34px 22px}
 footer a{color:#fff}
 
@@ -68,10 +75,10 @@ footer a{color:#fff}
 
 <div class="top">
   <div class="wrap">
-    <div class="mini" aria-hidden="true"><div class="ph"><div class="scr"><img src="../img/cover.jpg?v=3" alt=""><b>Instant Calm</b><span>Hypnosis Audio</span><i></i></div></div></div>
+    <div class="mini" aria-hidden="true"><div class="ph"><div class="scr"><img src="../img/cover.jpg?v=4" alt=""><b>Instant Calm</b><span>Hypnosis Audio</span><i></i></div></div></div>
     <div class="msg">
       <p class="t1">Congratulations! Your free Instant Calm audio is being delivered to your inbox. Please allow up to 10 minutes for it to arrive.</p>
-      <p class="t2">While You Wait, Read On To Discover How To Feel Calm For Good, With Personal Support From Urania.</p>
+      <p class="t2">While You Wait, Book Your Free 15-Minute Call With Urania Below.</p>
     </div>
   </div>
 </div>
@@ -80,13 +87,21 @@ footer a{color:#fff}
   <div class="wrap">
     <div class="head">
       <h1>Now Book Your <span class="hl">Free 1:1 Call</span> With Urania</h1>
-      <p class="sub">On this free 30-minute Zoom call, Urania helps you find what's really keeping you stuck in stress, and shows you how hypnotherapy can help you feel calm and safe again. Only a few spots open each week.</p>
+      <p class="sub">Your audio gives you a first taste of calm. On this free 15-minute call, Urania will show you how to make that calm last.</p>
       <div class="who"><img src="img/urania-ig.jpg" alt="Urania Nelom"><div><b>Urania Nelom</b><span>Hypnotherapist</span></div></div>
     </div>
-    <div class="cal"><div class="calendly-inline-widget" data-url="https://calendly.com/coachurania/survial-to-softness-clarity-call?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=7c2d3b"></div></div>
-    <p class="note">Pick a time that works for you. Free, 30 minutes, on Zoom.</p>
+    <div class="cal" id="book"><div class="calendly-inline-widget" data-url="https://calendly.com/coachurania/survial-to-softness-clarity-call?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=7c2d3b"></div></div>
+    <p class="note">Free. 15 minutes. On Zoom. Only a few spots each week.</p>
   </div>
 </main>
+
+<section class="first">
+  <div class="wrap">
+    <h2>You've Already Taken A Powerful First Step By Downloading Your Free Instant Calm Audio.</h2>
+    <p>But if you're ready to go beyond one moment of calm, and feel calm every day, book your free call with Urania.</p>
+    <a class="btn" href="#book">Book My Free Call</a>
+  </div>
+</section>
 
 <footer><a href="https://join.uranianelom.com/terms.html">Terms &amp; Conditions</a> · <a href="https://join.uranianelom.com/privacy.html">Privacy Policy</a><br>This call and audio are for relaxation and education. They are not therapy or medical treatment and do not replace the advice of a doctor or licensed mental health professional. Results cannot be guaranteed.<br>© 2026 Urania Nelom</footer>
 
