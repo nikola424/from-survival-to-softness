@@ -41,6 +41,12 @@ h1{font:700 clamp(30px,4vw,46px)/1.2 Poppins,sans-serif;letter-spacing:-.015em;c
 h1 .hl{color:var(--rust)}
 .head{text-align:center}
 .sub{max-width:700px;margin:18px auto 0;font:500 18px/1.55 Poppins,sans-serif}
+.lead{max-width:760px;margin:22px auto 0;font:600 21px/1.4 Poppins,sans-serif;color:var(--ink)}
+.box{display:inline-block;text-align:left;background:var(--blush);border-radius:14px;padding:22px 28px 8px;margin:26px auto 0;max-width:620px}
+.bh{font:600 17px/1.4 Poppins,sans-serif;color:var(--ink);margin:0 0 14px}
+ul.ticks{list-style:none;padding:0;margin:0}
+ul.ticks li{position:relative;padding:0 0 14px 30px;font:500 17px/1.45 Poppins,sans-serif;color:var(--text)}
+ul.ticks li:before{content:"";position:absolute;left:0;top:5px;width:17px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='14'%3E%3Cpath d='M2 7.5l4.5 4.5L15 2' fill='none' stroke='%237c2d3b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat}
 .who{display:flex;align-items:center;justify-content:center;gap:12px;margin:24px 0 0}
 .who img{width:56px;height:56px;border-radius:50%;object-fit:cover}
 .who b{display:block;color:var(--ink);font-size:15px;line-height:1.3;text-align:left}
@@ -48,12 +54,6 @@ h1 .hl{color:var(--rust)}
 .cal{max-width:1000px;margin:30px auto 0;border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(42,21,24,.5);border:1px solid #f0e2df;background:#fff}
 .cal .calendly-inline-widget{min-width:300px;height:720px}
 .note{text-align:center;font-size:14px;color:var(--mute);margin:16px 0 0}
-
-.first{background:var(--blush);padding:64px 0;text-align:center}
-.first h2{font:700 clamp(26px,3.2vw,38px)/1.25 Poppins,sans-serif;letter-spacing:-.015em;color:var(--ink);max-width:820px;margin:0 auto}
-.first p{max-width:680px;margin:18px auto 0;font:500 18px/1.55 Poppins,sans-serif}
-.btn{display:inline-block;margin-top:28px;background:var(--red);color:#fff;text-decoration:none;font:600 17px/1.2 Poppins,sans-serif;padding:17px 44px;border-radius:10px;box-shadow:0 12px 24px -12px rgba(99,34,48,.7)}
-.btn:hover{background:var(--red2)}
 
 footer{background:var(--red2);color:rgba(255,255,255,.75);text-align:center;font-size:12px;line-height:1.6;padding:34px 22px}
 footer a{color:#fff}
@@ -65,7 +65,9 @@ footer a{color:#fff}
   .t1,.t2{font-size:15px}
   .main{padding:40px 0 50px}
   .wrap{padding:0 16px}
-  .sub{font-size:16px}
+  .sub,ul.ticks li{font-size:16px}
+  .lead{font-size:18px}
+  .box{padding:18px 18px 4px}
   .cal{border-radius:12px;margin-left:-6px;margin-right:-6px}
   .cal .calendly-inline-widget{height:1000px}
 }
@@ -78,7 +80,7 @@ footer a{color:#fff}
     <div class="mini" aria-hidden="true"><div class="ph"><div class="scr"><img src="../img/cover.jpg?v=4" alt=""><b>Instant Calm</b><span>Hypnosis Audio</span><i></i></div></div></div>
     <div class="msg">
       <p class="t1">Congratulations! Your free Instant Calm audio is being delivered to your inbox. Please allow up to 10 minutes for it to arrive.</p>
-      <p class="t2">While You Wait, Book Your Free 15-Minute Call With Urania Below.</p>
+      <p class="t2">While You Wait, Read On To Discover How To Make Your Calm Last.</p>
     </div>
   </div>
 </div>
@@ -87,21 +89,23 @@ footer a{color:#fff}
   <div class="wrap">
     <div class="head">
       <h1>Now Book Your <span class="hl">Free 1:1 Call</span> With Urania</h1>
-      <p class="sub">Your audio gives you a first taste of calm. On this free 15-minute call, Urania will show you how to make that calm last.</p>
+      <p class="lead">You've Already Taken A Powerful First Step By Downloading Your Free Instant Calm Audio.</p>
+      <p class="sub">But if you're ready to go beyond one moment of calm - and start changing the way you think, feel, and react to stress every day - book your free 15-minute call with Urania below.</p>
+      <p class="sub">Here's why. Stress doesn't come from your to-do list. It comes from old beliefs deep in your subconscious, like "I'm not safe" or "I can never switch off". Until those beliefs change, the stress keeps coming back.</p>
+      <div class="box">
+        <p class="bh">On your free call, Urania will help you:</p>
+        <ul class="ticks">
+          <li>Find the old belief that keeps you stuck in stress</li>
+          <li>See how hypnotherapy can change it at the root</li>
+          <li>Find out if 1:1 hypnotherapy is right for you</li>
+        </ul>
+      </div>
       <div class="who"><img src="img/urania-ig.jpg" alt="Urania Nelom"><div><b>Urania Nelom</b><span>Hypnotherapist</span></div></div>
     </div>
     <div class="cal" id="book"><div class="calendly-inline-widget" data-url="https://calendly.com/coachurania/survial-to-softness-clarity-call?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=7c2d3b"></div></div>
     <p class="note">Free. 15 minutes. On Zoom. Only a few spots each week.</p>
   </div>
 </main>
-
-<section class="first">
-  <div class="wrap">
-    <h2>You've Already Taken A Powerful First Step By Downloading Your Free Instant Calm Audio.</h2>
-    <p>But if you're ready to go beyond one moment of calm, and feel calm every day, book your free call with Urania.</p>
-    <a class="btn" href="#book">Book My Free Call</a>
-  </div>
-</section>
 
 <footer><a href="https://join.uranianelom.com/terms.html">Terms &amp; Conditions</a> · <a href="https://join.uranianelom.com/privacy.html">Privacy Policy</a><br>This call and audio are for relaxation and education. They are not therapy or medical treatment and do not replace the advice of a doctor or licensed mental health professional. Results cannot be guaranteed.<br>© 2026 Urania Nelom</footer>
 
