@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instant Calm | Free 10-Minute Hypnosis by Urania Nelom</title>
+<meta name="description" content="Free 10-minute hypnosis audio for women facing stress, burnout, anxiety, or emotional exhaustion.">
+<meta property="og:title" content="Instant Calm | Free 10-Minute Hypnosis">
+<meta property="og:description" content="Free 10-minute hypnosis audio for women facing stress, burnout, anxiety, or emotional exhaustion.">
+<meta property="og:image" content="img/urania-calm.jpg">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Shippori+Mincho:wght@500;600;700&display=swap">
+<style>
+/* Look = Urania's (join.uranianelom.com): Shippori Mincho + Poppins, deep red + rose, near-white bg. */
+:root{--bg:#fffaf9;--blush:#fbeeee;--red:#8e1f30;--red2:#6f1424;--rose:#c76b78;--ink:#2b1218;--text:#6f5a5e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 18px/1.75 Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.serif{font-family:"Shippori Mincho",Georgia,serif;letter-spacing:-.02em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.center{text-align:center}
+
+/* hero image with the name on it (banner) */
+.hero{position:relative;max-width:1140px;margin:24px auto 0;border-radius:6px;overflow:hidden;min-height:460px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,18,24,.28),rgba(111,20,36,.55))}
+.hero-in{position:relative;z-index:1;padding:50px 24px;max-width:820px}
+.hero h1{font:600 clamp(54px,8vw,96px)/1 "Shippori Mincho",serif;letter-spacing:-.03em;margin:0 0 22px;color:#fff}
+.hero p{font:500 clamp(18px,2.2vw,25px)/1.45 Poppins;letter-spacing:.02em;margin:0 0 18px}
+.hero small{font:500 14px/1 Poppins;letter-spacing:.16em;text-transform:uppercase;opacity:.9}
+
+.intro{max-width:980px;margin:0 auto;padding:46px 24px 10px}
+.intro h2{font:600 36px/1.3 "Shippori Mincho",serif;color:var(--red);margin:0 0 18px}
+.intro .subh{font:500 30px/1.4 "Shippori Mincho",serif;color:var(--red);margin:0 0 28px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;border:0;cursor:pointer;font:500 17px/1 Poppins;padding:16px 30px;border-radius:6px;box-shadow:0 8px 20px -10px rgba(111,20,36,.6)}
+.btn:hover{background:var(--red2)}
+
+.who{max-width:980px;margin:0 auto;padding:40px 24px 10px}
+.who h3,.recv h3{font:600 32px/1.3 "Shippori Mincho",serif;color:var(--red);margin:0 0 10px}
+.who p{font:500 30px/1.45 "Shippori Mincho",serif;color:var(--red);margin:0}
+
+.recv{padding:40px 24px 50px}
+.recv h3{color:var(--rose)}
+.recv p{color:var(--rose);margin:0 0 10px}
+
+.wave{display:block;width:100%;height:60px}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:30px 0}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.split p{margin:0 0 6px}
+.split .gap{margin-top:24px}
+.split ul{margin:6px 0 24px;padding-left:22px}
+
+.quote{background:var(--rose);color:#fff;border-radius:4px;padding:34px 40px;margin:50px 0 34px;position:relative}
+.quote p{font:500 clamp(22px,2.4vw,30px)/1.45 "Shippori Mincho",serif;margin:0;transition:opacity .5s}
+.dots{display:flex;gap:8px;margin-top:18px}
+.dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.45)}
+.dots i.on{background:#fff}
+
+/* opt-in box (opens when the button is clicked) */
+.modal{position:fixed;inset:0;background:rgba(43,18,24,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:10}
+.modal.open{display:flex}
+.box{background:#fff;border-radius:10px;max-width:440px;width:100%;padding:34px 30px 26px;text-align:center;position:relative}
+.box h4{font:600 30px/1.2 "Shippori Mincho",serif;color:var(--red);margin:0 0 8px}
+.box p{font-size:15px;margin:0 0 18px}
+.box input{width:100%;font:400 16px Poppins;padding:14px 16px;border:1px solid #e3d3d6;border-radius:6px;margin-bottom:10px}
+.box .btn{width:100%}
+.box .x{position:absolute;right:14px;top:8px;background:none;border:0;font-size:26px;color:var(--text);cursor:pointer}
+
+footer{background:var(--red);color:#fff;text-align:center;padding:34px 24px;margin-top:60px;font-size:13px}
+footer p{max-width:780px;margin:0 auto 10px;opacity:.9}
+footer a{color:#fff}
+
+@media(max-width:820px){
+  .hero{margin:0;border-radius:0;min-height:420px}
+  .split{grid-template-columns:1fr;gap:28px}
+  .split.rev img{order:2}
+  .who p{font-size:24px}.intro .subh{font-size:24px}.intro h2{font-size:29px}
+  .quote{padding:26px 24px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="img/urania-calm.jpg" alt="">
+  <div class="hero-in">
+    <h1>Instant Calm</h1>
+    <p>A 10-minute hypnosis for women who have been "on" for so long… they've forgotten what it feels like to switch off.</p>
+    <small>Urania Nelom Hypnosis</small>
+  </div>
+</header>
+
+<section class="intro center">
+  <h2>Free 10-Minute Hypnosis Audio for Women Facing Stress, Burnout, Anxiety, or Emotional Exhaustion</h2>
+  <p class="subh">Instant Calm helps you begin returning to calm, safety, and connection with your feminine self — without forcing, pushing, or trying to think your way there.</p>
+  <button class="btn" data-open>Get The Free Audio</button>
+</section>
+
+<section class="who center">
+  <h3>Who This Is For</h3>
+  <p>Instant Calm was created for women who:</p>
+  <p>Feel overwhelmed by stress, burnout, or doing everything themselves.</p>
+  <p>Feel emotionally exhausted from carrying too much.</p>
+  <p>Spend more time worrying than resting.</p>
+  <p>Have lost touch with their own needs while caring for everyone else.</p>
+  <p>Long to feel calm, soft, and feminine again.</p>
+</section>
+
+<section class="recv center">
+  <h3>What You'll Receive</h3>
+  <p>✓ The Instant Calm hypnosis audio</p>
+  <p>✓ Only 10 minutes</p>
+  <p>✓ A gentle guided hypnosis designed for women feeling overwhelmed, exhausted, or disconnected from themselves</p>
+  <p>✓ Immediate download</p>
+  <p>✓ Yours to keep and revisit whenever you need it</p>
+  <p>✓ Completely free</p>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 L720 8 L1440 60 Z" fill="#f6dcdf"/><path d="M0 60 L720 24 L1440 60 Z" fill="#c76b78" opacity=".55"/><path d="M0 60 L720 40 L1440 60 Z" fill="#8e1f30"/></svg>
+
+<main class="wrap">
+  <div class="split">
+    <img src="img/p51.jpg" alt="Pink roses in a vase on a quiet table">
+    <div>
+      <p>Do you feel like you've been holding it together for far too long?</p>
+      <p>Do you find yourself constantly alert, overthinking, worrying, or waiting for the next thing to go wrong?</p>
+      <p>Has stress, burnout, or taking care of everyone else left you feeling disconnected from yourself?</p>
+      <p class="gap">This isn't weakness.</p>
+      <p>This is what happens when a body carries too much for too long.</p>
+      <p>And without support, survival mode can become a way of life.</p>
+      <p class="gap">This 10-minute audio becomes a sanctuary for your nervous system. A place to return to when life feels heavy, loud, or emotionally draining.</p>
+      <p class="gap">Inside this hypnosis, you are gently guided back to the part of yourself that was never overwhelmed by the outside world.</p>
+      <p>The place where your body remembers safety.</p>
+      <p>Where your mind softens.</p>
+      <p>Where your feminine energy becomes your own again.</p>
+      <p class="gap">This is the moment your body begins to learn:</p>
+      <p>I don't have to carry everything.</p>
+      <p>I don't have to be strong to be safe.</p>
+      <p>I can soften now.</p>
+    </div>
+  </div>
+
+  <div class="split rev">
+    <div>
+      <p>Imagine what it would feel like to:</p>
+      <ul>
+        <li>Feel calm instead of constantly braced</li>
+        <li>Stop expecting the worst</li>
+        <li>Feel safe inside your own body again</li>
+        <li>Quiet the mental noise</li>
+        <li>Have moments of genuine peace</li>
+        <li>Trust yourself more deeply</li>
+        <li>Feel like yourself again: soft, feminine, and present</li>
+      </ul>
+      <p>This is not about shutting the world out. It is about feeling safe enough inside that the world no longer overwhelms you.</p>
+      <p class="gap">Inside these 10 minutes, you will:</p>
+      <ul>
+        <li>Calm and regulate your nervous system</li>
+        <li>Release emotional tension and mental overwhelm</li>
+        <li>Reconnect with your softness and self-trust</li>
+        <li>Create an inner sense of safety you can return to anytime life feels like too much</li>
+      </ul>
+      <p>This hypnosis teaches your body how to come back to itself.</p>
+      <p class="gap">Calm.</p>
+      <p>Soft.</p>
+      <p>Safe.</p>
+      <p class="gap">You do not need to stay strong to get through life.</p>
+      <p>You only need to remember how to stay connected to yourself within it.</p>
+    </div>
+    <img src="img/p64.jpg" alt="Urania Nelom">
+  </div>
+
+  <div class="quote">
+    <p id="q">"After 10 minutes, your shoulders drop away from your ears."</p>
+    <div class="dots" id="dots"></div>
+  </div>
+
+  <div class="center"><button class="btn" data-open>Give Me Instant Calm</button></div>
+</main>
+
+<footer>
+  <p>© 2026 Urania Nelom · Feminine Energy &amp; Hypnosis</p>
+  <p>This audio is for relaxation and education. It is not therapy or medical treatment and does not replace the advice of a doctor or licensed mental health professional. Do not listen while driving.</p>
+  <p><a href="https://join.uranianelom.com/privacy.html">Privacy Policy</a> · <a href="https://join.uranianelom.com/terms.html">Terms</a></p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <form class="box" id="optin">
+    <button type="button" class="x" aria-label="Close" data-close>×</button>
+    <h4 id="mt">Instant Calm</h4>
+    <p>Where should I send your free 10-minute hypnosis?</p>
+    <input type="text" name="fields[first_name]" placeholder="First name" autocomplete="given-name" aria-label="First name">
+    <input type="email" name="email_address" placeholder="Email" required autocomplete="email" aria-label="Email">
+    <button class="btn" type="submit">Send Me The Audio</button>
+  </form>
+</div>
+
+<script>
+/* what she may feel (in place of testimonials, which Urania doesn't have yet) */
+var lines=["\"After 10 minutes, your shoulders drop away from your ears.\"","\"Your breath slows down and moves into your belly.\"","\"The to-do list in your head finally goes quiet.\"","\"You fall asleep easier tonight.\"","\"You feel soft, safe, and like yourself again.\""];
+var qi=0,q=document.getElementById("q"),dots=document.getElementById("dots");
+lines.forEach(function(_,i){var d=document.createElement("i");if(!i)d.className="on";dots.appendChild(d)});
+setInterval(function(){q.style.opacity=0;setTimeout(function(){qi=(qi+1)%lines.length;q.textContent=lines[qi];[].forEach.call(dots.children,function(d,i){d.className=i==qi?"on":""});q.style.opacity=1},500)},4500);
+
+var m=document.getElementById("modal");
+document.querySelectorAll("[data-open]").forEach(function(b){b.onclick=function(){m.classList.add("open");m.querySelector('input[type=text]').focus()}});
+m.querySelector("[data-close]").onclick=function(){m.classList.remove("open")};
+m.onclick=function(e){if(e.target===m)m.classList.remove("open")};
+
+/* Kit form: subscribe, then go to the listen page */
+var KIT_FORM_ID="KIT_FORM_ID";
+document.getElementById("optin").onsubmit=function(e){
+  e.preventDefault();var f=e.target,b=f.querySelector("[type=submit]");b.disabled=true;b.textContent="Sending…";
+  var fn=(f.querySelector('[name="fields[first_name]"]').value||"").trim();
+  fetch("https://app.kit.com/forms/"+KIT_FORM_ID+"/subscriptions",{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}})
+    .catch(function(){}).finally(function(){location.href="listen/"+(fn?"?n="+encodeURIComponent(fn):"")});
+};
+</script>
+</body>
+</html>
