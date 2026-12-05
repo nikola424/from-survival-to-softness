@@ -154,7 +154,7 @@ footer a{color:#fff}
 <section class="sec glowL">
   <h2>Finally Break Free From Stress and Feel Naturally Calm</h2>
   <div class="two">
-    <img src="img/calm.jpg?v=4" alt="A calm woman meditating on a sofa with her eyes closed">
+    <img src="img/calm.jpg?v=5" alt="A calm woman with her eyes closed and her hand on her heart">
     <div>
       <p class="lead">Listen to Urania Nelom's Instant Calm hypnosis for FREE and:</p>
       <ul class="ticks">
@@ -196,7 +196,7 @@ f.onsubmit=function(e){
   var n=f.first_name.value.trim(),m=f.email_address.value.trim();
   if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){document.getElementById("err").style.display="block";return}
   var b=f.querySelector("button");b.disabled=true;b.textContent="Sending...";
-  var go=function(){location.href="../instant-calm/listen/?n="+encodeURIComponent(n)};
+  var go=function(){location.href="thank-you/"};
   if(KIT_FORM_ID==="KIT_FORM_ID"){go();return}
   var fd=new FormData();fd.append("email_address",m);fd.append("fields[first_name]",n);fd.append("fields[source]","dm");
   fetch("https://app.kit.com/forms/"+KIT_FORM_ID+"/subscriptions",{method:"POST",body:fd,mode:"no-cors"}).then(go,go);
