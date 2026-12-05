@@ -14,7 +14,7 @@
 /* Mechanism + layout: Marisa Peer, hl.marisapeer.com/free-anxiety-meditation (1:1 section order, 2-column hero,
    cutout of the expert + phone mockup left, form card right, photo + ticks, "How it works" with wide photo, line-art flowers).
    Colours: Urania (red, rose, blush). Font: Poppins only. */
-:root{--blush:#eef3ea;--blush2:#e2eadc;--rose:#8fa985;--red:#4f6b4a;--red2:#3a5236;--ink:#1f2a1e;--text:#435040;--mute:#7d887a;--line:#dde5d6}
+:root{--blush:#fbeeec;--blush2:#f5dfdc;--rose:#d4917f;--red:#7c2d3b;--red2:#632230;--ink:#2a1518;--text:#4d3a3e;--mute:#8d7b7f;--line:#eedfdc}
 *{box-sizing:border-box}
 html,body{margin:0}
 html{scroll-behavior:smooth}
@@ -29,7 +29,7 @@ img{display:block;max-width:100%}
 .head{position:relative;max-width:940px;margin:0 auto;text-align:center}
 .topline{display:inline-block;font:600 18px/1.45 Poppins,sans-serif;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
 h1{font:700 clamp(27px,3.6vw,40px)/1.18 Poppins,sans-serif;letter-spacing:-.02em;color:var(--ink);margin:20px 0 0}
-h1 .hl{color:#5f8a52}
+h1 .hl{color:#c0583a}
 .rule{width:150px;height:3px;background:var(--rose);margin:24px auto 22px;border-radius:3px}
 .sub{font:400 18px/1.55 Poppins,sans-serif;color:var(--text);max-width:760px;margin:0 auto;text-wrap:balance}
 .heroGrid{position:relative;max-width:1060px;margin:36px auto 0;display:grid;grid-template-columns:1fr 470px;gap:40px;align-items:start}
@@ -39,8 +39,8 @@ h1 .hl{color:#5f8a52}
 .ph{position:absolute;border-radius:34px;background:#0d0b0c;padding:9px;box-shadow:0 30px 50px -24px rgba(0,0,0,.55)}
 .ph.back{left:78px;top:26px;width:178px;height:372px;transform:rotate(6deg)}
 .ph.front{left:0;top:0;width:196px;height:410px;z-index:2}
-.scr{height:100%;border-radius:26px;background:linear-gradient(180deg,#26302a,#121613);color:#fff;display:flex;flex-direction:column;align-items:center;padding:12px 16px 18px;overflow:hidden}
-.ph.back .scr{background:linear-gradient(180deg,#26302a,#121613)}
+.scr{height:100%;border-radius:26px;background:linear-gradient(180deg,#2b2326,#141012);color:#fff;display:flex;flex-direction:column;align-items:center;padding:12px 16px 18px;overflow:hidden}
+.ph.back .scr{background:linear-gradient(180deg,#2b2326,#141012)}
 .notch{width:66px;height:18px;border-radius:12px;background:#000;margin:0 auto 26px}
 .disc{width:132px;height:132px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.25)}
 .ph.back .disc{width:120px;height:120px;margin-left:60px;opacity:.85}
@@ -52,35 +52,35 @@ h1 .hl{color:#5f8a52}
 .tm{width:100%;display:flex;justify-content:space-between;font-size:8px;opacity:.6;margin-top:5px}
 .btns{display:flex;gap:26px;align-items:center;margin-top:12px;font-size:12px}
 .pods{position:absolute;left:150px;bottom:-30px;width:96px;z-index:3;filter:drop-shadow(0 16px 18px rgba(0,0,0,.25))}
-.btns .pl{width:34px;height:34px;border-radius:50%;background:#fff;color:#121613;display:flex;align-items:center;justify-content:center;padding-left:2px}
+.btns .pl{width:34px;height:34px;border-radius:50%;background:#fff;color:#141012;display:flex;align-items:center;justify-content:center;padding-left:2px}
 
 /* FORM CARD */
-.formcard{position:relative;z-index:2;background:#fff;border-radius:20px;padding:30px 30px 28px;margin:24px 0 60px;box-shadow:0 30px 60px -36px rgba(31,42,30,.4);border:1px solid var(--line)}
+.formcard{position:relative;z-index:2;background:#fff;border-radius:20px;padding:30px 30px 28px;margin:24px 0 60px;box-shadow:0 30px 60px -36px rgba(42,21,24,.4);border:1px solid var(--line)}
 .formcard h2{font:600 17px/1.45 Poppins,sans-serif;color:var(--ink);text-align:center;margin:0 0 22px}
 .field{position:relative}
 .field svg{position:absolute;left:15px;top:17px;width:16px;height:16px;stroke:var(--mute)}
-input{width:100%;font:400 15px Poppins,sans-serif;color:var(--ink);padding:14px 15px;border:1px solid #d6dfcf;border-radius:8px;background:#f8faf6;margin:0 0 13px}
+input{width:100%;font:400 15px Poppins,sans-serif;color:var(--ink);padding:14px 15px;border:1px solid #e6d6d3;border-radius:8px;background:#fdf9f8;margin:0 0 13px}
 .field input{padding-left:40px}
-input:focus{outline:none;border-color:var(--rose);background:#fff;box-shadow:0 0 0 3px rgba(143,169,133,.2)}
+input:focus{outline:none;border-color:var(--rose);background:#fff;box-shadow:0 0 0 3px rgba(212,145,127,.2)}
 .consent{font-size:12px;color:var(--mute);line-height:1.5;margin:2px 0 18px}
 .consent a{color:var(--red)}
 .formcard .btn{margin-top:6px}
-.btn{display:block;width:100%;border:0;cursor:pointer;text-align:center;text-decoration:none;background:var(--red);color:#fff;font:700 16px/1.2 Poppins,sans-serif;letter-spacing:.02em;text-transform:uppercase;padding:17px 18px;border-radius:8px;box-shadow:0 10px 22px -10px rgba(58,82,54,.6);transition:background .2s,transform .2s}
+.btn{display:block;width:100%;border:0;cursor:pointer;text-align:center;text-decoration:none;background:var(--red);color:#fff;font:700 16px/1.2 Poppins,sans-serif;letter-spacing:.02em;text-transform:uppercase;padding:17px 18px;border-radius:8px;box-shadow:0 10px 22px -10px rgba(99,34,48,.55);transition:background .2s,transform .2s}
 .btn:hover{background:var(--red2);transform:translateY(-1px)}
 .btn[disabled]{opacity:.7;cursor:wait}
 .err{display:none;color:var(--red);font-size:13px;text-align:center;margin:10px 0 0}
 
 /* SECTIONS */
 .sec{position:relative;overflow:hidden;padding:84px 22px}
-.sec.glowL{background:radial-gradient(560px 220px at 0% 40%,rgba(222,233,214,.7),transparent 70%),#fff}
-.sec.glowR{background:radial-gradient(560px 220px at 100% 60%,rgba(222,233,214,.7),transparent 70%),#fff}
+.sec.glowL{background:radial-gradient(560px 220px at 0% 40%,rgba(248,222,218,.7),transparent 70%),#fff}
+.sec.glowR{background:radial-gradient(560px 220px at 100% 60%,rgba(248,222,218,.7),transparent 70%),#fff}
 .sec h2{font:700 clamp(26px,3.2vw,36px)/1.25 Poppins,sans-serif;letter-spacing:-.015em;color:var(--ink);text-align:center;max-width:860px;margin:0 auto 56px}
 .two{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
 .two img{width:100%;aspect-ratio:10/9;object-fit:cover;object-position:50% 30%;border-radius:20px}
 .lead{font-weight:600;color:var(--ink);font-size:16px;margin:0 0 14px}
 ul.ticks{list-style:none;padding:0;margin:0}
 ul.ticks li{position:relative;padding:0 0 13px 30px;color:var(--ink);font-size:15.5px;line-height:1.5}
-ul.ticks li:before{content:"";position:absolute;left:0;top:4px;width:17px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='14'%3E%3Cpath d='M2 7.5l4.5 4.5L15 2' fill='none' stroke='%234f6b4a' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat}
+ul.ticks li:before{content:"";position:absolute;left:0;top:4px;width:17px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='14'%3E%3Cpath d='M2 7.5l4.5 4.5L15 2' fill='none' stroke='%237c2d3b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat}
 ul.ticks li b{font-weight:700}
 .cta{max-width:330px;margin:56px auto 0}
 .cta .btn{font-size:14px;padding:16px}
@@ -119,7 +119,7 @@ footer a{color:#fff}
     <a class="topline" href="#form">Download Your FREE Instant Calm Audio, Usually Worth $49</a>
     <h1>Rewire Your Subconscious to <span class="hl">Feel Instantly Calm</span>, Safe, and In Control and Break Through False Beliefs That Create <span class="hl">Stress and Overwhelm</span>, With This Free Hypnosis Audio by Hypnotherapist Urania Nelom</h1>
     <div class="rule"></div>
-    <p class="sub">Transform Stress and Overthinking Into Inner Peace &amp; Experience the Shift From the Hypnotherapist Whose Meditations Have Over 1 Million Views, Now Yours, Completely Free</p>
+    <p class="sub">Transform Stress and Overthinking Into Inner Peace &amp; Experience the Shift That Has Helped Thousands Release Stress, Quiet Their Minds, and Feel Calm Again, Now Yours, Completely Free</p>
   </div>
 
   <div class="heroGrid">
