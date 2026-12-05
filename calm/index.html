@@ -29,12 +29,12 @@ img{display:block;max-width:100%}
 .head{position:relative;max-width:940px;margin:0 auto;text-align:center}
 .topline{display:inline-block;font:600 18px/1.45 Poppins,sans-serif;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
 h1{font:700 clamp(27px,3.6vw,40px)/1.18 Poppins,sans-serif;letter-spacing:-.02em;color:var(--ink);margin:20px 0 0}
-h1 .hl{color:var(--red)}
+h1 .hl{color:#4f7f5c}
 .rule{width:150px;height:3px;background:var(--rose);margin:24px auto 22px;border-radius:3px}
 .sub{font:400 18px/1.55 Poppins,sans-serif;color:var(--text);max-width:760px;margin:0 auto}
-.heroGrid{position:relative;max-width:1060px;margin:34px auto 0;display:grid;grid-template-columns:1fr 470px;gap:40px;align-items:end}
-.visual{position:relative;height:560px}
-.cut{position:absolute;left:0;bottom:0;height:540px;width:auto}
+.heroGrid{position:relative;max-width:1060px;margin:36px auto 0;display:grid;grid-template-columns:1fr 470px;gap:40px;align-items:start}
+.visual{position:relative;height:500px}
+.cut{position:absolute;left:0;bottom:0;height:500px;width:auto}
 .phones{position:absolute;left:250px;bottom:18px;width:260px;height:420px;transform:scale(.8);transform-origin:bottom left}
 .ph{position:absolute;border-radius:34px;background:#0d0b0c;padding:9px;box-shadow:0 30px 50px -24px rgba(0,0,0,.55)}
 .ph.back{left:78px;top:26px;width:178px;height:372px;transform:rotate(6deg)}
@@ -51,10 +51,11 @@ h1 .hl{color:var(--red)}
 .prog i{display:block;width:30%;height:100%;background:var(--rose)}
 .tm{width:100%;display:flex;justify-content:space-between;font-size:8px;opacity:.6;margin-top:5px}
 .btns{display:flex;gap:26px;align-items:center;margin-top:12px;font-size:12px}
+.pods{position:absolute;left:128px;bottom:-26px;width:112px;z-index:3;filter:drop-shadow(0 16px 18px rgba(0,0,0,.25))}
 .btns .pl{width:34px;height:34px;border-radius:50%;background:#fff;color:#141012;display:flex;align-items:center;justify-content:center;padding-left:2px}
 
 /* FORM CARD */
-.formcard{position:relative;z-index:2;background:#fff;border-radius:20px;padding:30px 30px 28px;margin-bottom:60px;box-shadow:0 30px 60px -36px rgba(36,16,20,.45);border:1px solid var(--line)}
+.formcard{position:relative;z-index:2;background:#fff;border-radius:20px;padding:30px 30px 28px;margin:24px 0 60px;box-shadow:0 30px 60px -36px rgba(36,16,20,.45);border:1px solid var(--line)}
 .formcard h2{font:600 17px/1.45 Poppins,sans-serif;color:var(--ink);text-align:center;margin:0 0 22px}
 .field{position:relative}
 .field svg{position:absolute;left:15px;top:17px;width:16px;height:16px;stroke:var(--mute)}
@@ -73,7 +74,7 @@ input:focus{outline:none;border-color:var(--rose);background:#fff;box-shadow:0 0
 .sec{position:relative;overflow:hidden;padding:84px 22px}
 .sec.glowL{background:radial-gradient(560px 220px at 0% 40%,rgba(247,214,220,.55),transparent 70%),#fff}
 .sec.glowR{background:radial-gradient(560px 220px at 100% 60%,rgba(247,214,220,.55),transparent 70%),#fff}
-.sec h2{font:700 clamp(26px,3.2vw,36px)/1.25 Poppins,sans-serif;letter-spacing:-.015em;color:var(--ink);text-align:center;max-width:820px;margin:0 auto 40px}
+.sec h2{font:700 clamp(26px,3.2vw,36px)/1.25 Poppins,sans-serif;letter-spacing:-.015em;color:var(--ink);text-align:center;max-width:860px;margin:0 auto 56px}
 .two{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
 .two img{width:100%;aspect-ratio:10/9;object-fit:cover;object-position:50% 30%;border-radius:20px}
 .lead{font-weight:600;color:var(--ink);font-size:16px;margin:0 0 14px}
@@ -81,7 +82,7 @@ ul.ticks{list-style:none;padding:0;margin:0}
 ul.ticks li{position:relative;padding:0 0 13px 30px;color:var(--ink);font-size:15.5px;line-height:1.5}
 ul.ticks li:before{content:"";position:absolute;left:0;top:4px;width:17px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='14'%3E%3Cpath d='M2 7.5l4.5 4.5L15 2' fill='none' stroke='%238e1f30' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat}
 ul.ticks li b{font-weight:700}
-.cta{max-width:330px;margin:40px auto 0}
+.cta{max-width:330px;margin:56px auto 0}
 .cta .btn{font-size:14px;padding:16px}
 .narrow{max-width:740px;margin:0 auto;position:relative}
 .wide{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:50% 30%;border-radius:20px;margin:0 0 26px}
@@ -93,13 +94,14 @@ footer{background:var(--red2);color:rgba(255,255,255,.75);text-align:center;font
 footer a{color:#fff}
 
 @media(max-width:900px){
+  .sec h2{margin-bottom:34px}.cta{margin-top:36px}
   .hero{padding:32px 18px 0}
   .lotus{width:150px}.hero .l1{left:-62px;top:-78px;opacity:.6}.hero .l2{display:none}
   .topline{font-size:15.5px}
   .sub{font-size:16px}
-  .heroGrid{grid-template-columns:1fr;gap:0;margin-top:18px}
-  .visual{height:400px;max-width:380px;width:100%;margin:0 auto}
-  .cut{height:390px;left:-6px}
+  .heroGrid{grid-template-columns:1fr;gap:0;margin-top:14px}
+  .visual{height:380px;max-width:380px;width:100%;margin:0 auto}
+  .cut{height:380px;left:-6px}
   .phones{left:auto;right:-14px;bottom:6px;transform:scale(.66);transform-origin:bottom right}
   .formcard{padding:26px 20px 24px;margin:0 0 44px}
   .sec{padding:64px 20px}
@@ -135,6 +137,7 @@ footer a{color:#fff}
           <div class="tm"><span>00:00</span><span>16:17</span></div>
           <div class="btns"><span>&#9198;</span><span class="pl">&#9654;</span><span>&#9197;</span></div>
         </div></div>
+        <img class="pods" src="img/airpods.png" alt="">
       </div>
     </div>
 
@@ -149,9 +152,9 @@ footer a{color:#fff}
 </header>
 
 <section class="sec glowL">
-  <h2>Finally Break Free From Stress and Feel Calm Again</h2>
+  <h2>Finally Break Free From Stress and Feel Calm, Safe, and In Control</h2>
   <div class="two">
-    <img src="img/calm.jpg" alt="Urania Nelom">
+    <img src="img/calm.jpg?v=2" alt="A woman breathing calmly with her hand on her heart">
     <div>
       <p class="lead">Listen to Urania Nelom's Instant Calm hypnosis for FREE and:</p>
       <ul class="ticks">
@@ -177,7 +180,7 @@ footer a{color:#fff}
     <ul class="ticks">
       <li><b>Relax Deeply.</b> Let go of tension and stress as you sink into a peaceful, hypnotic state.</li>
       <li><b>Rewire Your Beliefs.</b> Replace stressful thought patterns with calm, confident inner dialogue.</li>
-      <li><b>Feel Calm Again.</b> Experience lasting peace and calm, and watch your whole life change.</li>
+      <li><b>Feel Calm and In Control.</b> Experience lasting peace and calm, and watch your whole life change.</li>
     </ul>
   </div>
   <div class="cta"><a class="btn" href="#form">Access &amp; Start Listening Now</a></div>
